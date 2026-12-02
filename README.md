@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Asfak Ali 👋
 
-<!--
-**asfakali/asfakali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Researcher | Engineer | Entrepreneur
 
-Here are some ideas to get you started:
+I am a PhD researcher in Electronics & Telecommunication Engineering at Jadavpur University, working at the intersection of Artificial Intelligence, Computer Vision, Deep Learning, and Intelligent Systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am also the Founder & CEO of **Deep Duo Foundation (DDF)**, where we build AI-powered products, intelligent software platforms, and next-generation hardware solutions.
+
+### 🔬 Research Interests
+- Computer Vision & Object Tracking
+- Image Restoration under Adverse Weather Conditions
+- Large Language Models (LLMs)
+- Multimodal AI & Foundation Models
+- Edge AI & Embedded Intelligence
+- Robotics and Autonomous Systems
+
+### 🚀 Building
+- **Abhyzo** – AI-powered gamified learning platform
+- **ResearcherNet** – Research collaboration ecosystem
+- **BodhiQ** – Learning Management System
+- **SiliconForge** – Intelligent EDA ecosystem
+- **KayaAI** – Multi-agent robotic swarm orchestration
+- **DDF Omni** – Multimodal AI research initiative
+
+### 🛠️ Technology Stack
+Python · PyTorch · TensorFlow · LangChain · Transformers · OpenCV · C++ · TypeScript · Flutter · FastAPI · Docker · PostgreSQL
+
+### 🎓 Research & Innovation
+PhD Research: Real-Time Object Tracking System for Adverse Climate Conditions.
+
+Working towards practical AI systems that bridge research, engineering, and real-world applications.
+
+### 🤝 Let's Connect
+Open to research collaborations, innovative projects, and technology partnerships.
